@@ -1,6 +1,6 @@
 Modèle,Précision,Rappel,F1 macro,PR-AUC,FPR (%),Inférence (ms/1000 flux)
-Régression logistique (25 var.),0.62,0.768,0.645,0.773,30.409,0.9
-Random Forest (25 var.),0.969,0.857,0.87,0.869,0.05,11.4
-LightGBM (25 var.),0.372,0.514,0.384,0.307,60.889,46.5
-Random Forest (sans port),0.952,0.852,0.868,0.868,0.105,8.1
-LightGBM (sans port),0.958,0.863,0.872,0.873,0.08,106.8
+Régression logistique (25 var.),0.62,0.768,0.644,0.774,30.4,0.5
+Random Forest (25 var.),0.969,0.857,0.87,0.869,0.05,6.9
+LightGBM (25 var.),0.372,0.514,0.384,0.307,60.889,49.5
+Random Forest (sans port),0.952,0.852,0.868,0.868,0.105,6.7
+LightGBM (sans port),0.958,0.863,0.872,0.873,0.08,97.8

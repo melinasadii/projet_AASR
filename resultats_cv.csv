@@ -1,4 +1,4 @@
 Modèle,F1 macro,Rappel macro,Précision macro,Temps (s)
-Régression logistique,0.673 ± 0.008,0.912,0.636,99
-Random Forest,0.986 ± 0.008,0.978,0.996,78
-LightGBM,0.994 ± 0.005,0.992,0.996,89
+Régression logistique,0.673 ± 0.008,0.912,0.636,91
+Random Forest,0.986 ± 0.008,0.978,0.996,68
+LightGBM,0.994 ± 0.005,0.992,0.996,75
